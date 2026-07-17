@@ -1,0 +1,24 @@
+{
+	"RQ1 Credentials": {
+		"scope": "plaintext,dotenv",
+		"prefix": "rq1-creds",
+		"body": [
+			"# RQ1 Credentials for MCP Boilerplate",
+			"RQ1_USER=${1:your_username}",
+			"RQ1_PASSWORD=${2:your_password}",
+			"RQ1_BASE_URL=${3|PRODUCTIVE,ACCEPTANCE,APPROVAL|}"
+		],
+		"description": "RQ1 credentials template for .env file"
+	},
+	"MCP Boilerplate Config": {
+		"scope": "plaintext,dotenv",
+		"prefix": "mcp-config",
+		"body": [
+			"# MCP Boilerplate Configuration",
+			"RQ1_USER=${1:your_username}",
+			"RQ1_PASSWORD=${2:your_password}",
+			"RQ1_BASE_URL=${3:PRODUCTIVE}"
+		],
+		"description": "Complete MCP Boilerplate configuration"
+	}
+}

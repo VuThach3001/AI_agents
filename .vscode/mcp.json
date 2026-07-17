@@ -1,0 +1,13 @@
+{
+	"servers": {
+		"mcp_cpdfs": {
+			"url": "http://hc-c-002lw.hc1.apac.bosch.com:8082/sse",
+			"type": "http"
+		},
+		"mcp_boilerplate": {
+			"url": "http://127.0.0.1:5500/sse",
+			"type": "http"
+		}
+	},
+	"inputs": []
+}
